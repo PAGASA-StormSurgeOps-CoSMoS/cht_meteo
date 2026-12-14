@@ -30,7 +30,7 @@ dependencies = [
     "netCDF4",
 	"tqdm",
 	"ecmwf-opendata",
-	"cfgrib"]
+	"cfgrib",]
 
 dynamic = ["version"]
 
